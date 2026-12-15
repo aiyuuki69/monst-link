@@ -1,0 +1,1 @@
+import{f as e}from"./features-D-EEQHHU.js";import{t}from"./FeaturePage-BSxO1Wkj.js";var n=e();function r(){return(0,n.jsx)(t,{id:`community`})}export{r as component};
