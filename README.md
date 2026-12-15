@@ -1,1 +1,1 @@
-# monst-link
+[web](https://monster-strike-mate-hub.lovable.app)
